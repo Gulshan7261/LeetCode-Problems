@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0509-fibonacci-number) |
 | [0633-sum-of-square-numbers](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0633-sum-of-square-numbers) |
 | [1154-day-of-the-year](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1154-day-of-the-year) |
+| [1185-day-of-the-week](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1185-day-of-the-week) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1248-count-number-of-nice-subarrays) |
 ## Bit Manipulation
 |  |
