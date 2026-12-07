@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0404-sum-of-left-leaves) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0655-print-binary-tree](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0655-print-binary-tree) |
+| [0897-increasing-order-search-tree](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0897-increasing-order-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0938-range-sum-of-bst) |
 ## Matrix
 |  |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0655-print-binary-tree](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0655-print-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0897-increasing-order-search-tree](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0897-increasing-order-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0938-range-sum-of-bst) |
 | [1609-even-odd-tree](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1609-even-odd-tree) |
 ## Binary Tree
@@ -237,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0655-print-binary-tree](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0655-print-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0897-increasing-order-search-tree](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0897-increasing-order-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0938-range-sum-of-bst) |
 | [1609-even-odd-tree](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1609-even-odd-tree) |
 ## Breadth-First Search
@@ -361,12 +364,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0143-reorder-list) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0589-n-ary-tree-preorder-traversal) |
+| [0897-increasing-order-search-tree](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0897-increasing-order-search-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
 | [0450-delete-node-in-a-bst](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0897-increasing-order-search-tree](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0897-increasing-order-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0938-range-sum-of-bst) |
 ## Bucket Sort
 |  |
