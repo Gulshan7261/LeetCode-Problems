@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1154-day-of-the-year](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1154-day-of-the-year) |
 | [1185-day-of-the-week](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1185-day-of-the-week) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1248-count-number-of-nice-subarrays) |
+| [1922-count-good-numbers](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1922-count-good-numbers) |
 | [1952-three-divisors](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1952-three-divisors) |
 | [2413-smallest-even-multiple](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/2413-smallest-even-multiple) |
 ## Bit Manipulation
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0509-fibonacci-number) |
+| [1922-count-good-numbers](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1922-count-good-numbers) |
 ## Dynamic Programming
 |  |
 | ------- |
