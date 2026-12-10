@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1248-count-number-of-nice-subarrays) |
 | [1922-count-good-numbers](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1922-count-good-numbers) |
 | [1952-three-divisors](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1952-three-divisors) |
+| [2180-count-integers-with-even-digit-sum](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2413-smallest-even-multiple](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/2413-smallest-even-multiple) |
 ## Bit Manipulation
 |  |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0258-add-digits) |
+| [2180-count-integers-with-even-digit-sum](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/2180-count-integers-with-even-digit-sum) |
 ## Linked List
 |  |
 | ------- |
