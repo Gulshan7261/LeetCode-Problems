@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/2206-divide-array-into-equal-pairs) |
 | [2540-minimum-common-value](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/2540-minimum-common-value) |
+| [2605-form-smallest-number-from-two-digit-arrays](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/3364-minimum-positive-sum-subarray) |
 ## String
 |  |
@@ -277,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0204-count-primes](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0204-count-primes) |
 | [1952-three-divisors](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1952-three-divisors) |
+| [2605-form-smallest-number-from-two-digit-arrays](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
 ## Primality Test
 |  |
 | ------- |
@@ -315,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1248-count-number-of-nice-subarrays) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/2206-divide-array-into-equal-pairs) |
 | [2540-minimum-common-value](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/2540-minimum-common-value) |
+| [2605-form-smallest-number-from-two-digit-arrays](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
