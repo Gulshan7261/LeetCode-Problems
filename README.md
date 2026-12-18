@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1328-break-a-palindrome](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1328-break-a-palindrome) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/2223-sum-of-scores-of-built-strings) |
 | [3136-valid-word](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/3136-valid-word) |
+| [3794-reverse-string-prefix](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/3794-reverse-string-prefix) |
 ## Backtracking
 |  |
 | ------- |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2540-minimum-common-value](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/2540-minimum-common-value) |
+| [3794-reverse-string-prefix](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/3794-reverse-string-prefix) |
 ## Sorting
 |  |
 | ------- |
