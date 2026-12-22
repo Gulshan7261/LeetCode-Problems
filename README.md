@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1154-day-of-the-year](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1154-day-of-the-year) |
 | [1328-break-a-palindrome](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1328-break-a-palindrome) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/2223-sum-of-scores-of-built-strings) |
+| [2716-minimize-string-length](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/2716-minimize-string-length) |
 | [3110-score-of-a-string](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/3110-score-of-a-string) |
 | [3136-valid-word](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/3136-valid-word) |
 | [3794-reverse-string-prefix](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/3794-reverse-string-prefix) |
@@ -328,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2206-divide-array-into-equal-pairs](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/2206-divide-array-into-equal-pairs) |
 | [2540-minimum-common-value](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/2540-minimum-common-value) |
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
+| [2716-minimize-string-length](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/2716-minimize-string-length) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
