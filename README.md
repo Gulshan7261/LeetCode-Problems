@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1122-relative-sort-array](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1122-relative-sort-array) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1248-count-number-of-nice-subarrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1726-tuple-with-same-product](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1726-tuple-with-same-product) |
 | [2057-smallest-index-with-equal-value](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/2057-smallest-index-with-equal-value) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1154-day-of-the-year](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1154-day-of-the-year) |
 | [1328-break-a-palindrome](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1328-break-a-palindrome) |
 | [1556-thousand-separator](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1556-thousand-separator) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1903-largest-odd-number-in-string](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/1903-largest-odd-number-in-string) |
 | [2063-vowels-of-all-substrings](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/2063-vowels-of-all-substrings) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/Gulshan7261/LeetCode-Problems/tree/master/2223-sum-of-scores-of-built-strings) |
